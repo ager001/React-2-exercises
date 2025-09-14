@@ -1,0 +1,21 @@
+Header{
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: darkblue;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+li{
+    list-style-type: none;
+}
+ul{
+    padding: 0;
+}
